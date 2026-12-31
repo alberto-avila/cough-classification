@@ -2,6 +2,8 @@
 
 An exploratory study of whether cough recordings can separate people with COPD from healthy people. The full analysis, with an explanation of every step, is in [`cough_classification.ipynb`](cough_classification.ipynb).
 
+**Short documents (PDF):** [One-page scientific summary](Scientific_Summary.pdf) · [Research significance statement](Research_Significance.pdf)
+
 **Main finding:** I found a hint of a COPD signal in cough audio (AUC of about 0.70 within the same recording batch), but it did not carry over reliably from one batch to another. The full dataset is also confounded: a model that sees only the recording month, ID series and recording length, and *no audio*, reaches an AUC of 0.81 to 0.84 and beats every audio model.
 
 ## Scientific summary
@@ -56,6 +58,8 @@ The first run downloads the five models from Hugging Face. It took 10 to 15 minu
 | Path | Contents |
 |---|---|
 | `cough_classification.ipynb` | Full analysis with outputs |
+| `Scientific_Summary.pdf` | One-page scientific summary |
+| `Research_Significance.pdf` | Research significance statement |
 | `figures/` | Charts from the notebook |
 | `results/` | All scores as CSV files |
 
