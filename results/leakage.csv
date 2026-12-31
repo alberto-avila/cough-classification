@@ -1,0 +1,6 @@
+embedding,Split by recording (wrong),Split by subject,Inflation
+AST,0.7762,0.6700,0.1062
+CLAP,0.7635,0.6566,0.1069
+WavLM,0.7274,0.6285,0.0989
+Whisper,0.7127,0.6318,0.0809
+wav2vec2,0.8099,0.7148,0.0951

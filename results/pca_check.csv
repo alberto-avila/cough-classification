@@ -1,0 +1,6 @@
+representation,"Random Forest, full","XGBoost, full","Random Forest, PCA","XGBoost, PCA"
+AST,0.6483,0.6774,0.6632,0.6556
+CLAP,0.6822,0.7082,0.7051,0.6638
+WavLM,0.5938,0.6080,0.5649,0.6092
+Whisper,0.6212,0.6420,0.5887,0.5875
+wav2vec2,0.7348,0.7129,0.7149,0.6579

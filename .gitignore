@@ -1,0 +1,15 @@
+# Data: download it from Zenodo (see README)
+COPD-Cough (CC)/
+*.wav
+*.zip
+
+# Personal documents and notes
+*.docx
+TODO.md
+todo.md
+
+# Generated or local files
+cache/
+.ipynb_checkpoints/
+__pycache__/
+.venv/

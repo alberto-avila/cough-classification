@@ -1,0 +1,12 @@
+ipykernel==6.31.0
+joblib==1.5.2
+jupyter==1.1.1
+librosa==1.1.0
+matplotlib==3.10.6
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.7.2
+soundfile==0.14.0
+torch==2.11.0
+transformers==5.5.4
+xgboost==3.5.0
